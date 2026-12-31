@@ -1,6 +1,8 @@
 # GridDraw
 
-<!-- demo animation: docs/demo.webp, coming soon -->
+<p align="center"><img src="docs/demo.webp" alt="GridDraw demo" width="720"></p>
+
+<p align="center"><a href="docs/griddraw-teaser.mp4">Watch the full demo (with sound)</a></p>
 
 **GridDraw is a macOS menu bar app that places windows by drawing a rectangle on a grid.**
 
